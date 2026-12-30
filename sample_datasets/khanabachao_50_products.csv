@@ -1,0 +1,51 @@
+name,sku,category,brand,quantity,unit,purchase_price,selling_price,expiry_date,batch_number,supplier,barcode
+Amul Taaza Toned Milk 500ml,DRY-001,Dairy,Amul,24,packets,24,30,2027-01-01,AM-2612A,Amul Dairy Distributor,8901262150118
+Amul Gold Full Cream Milk 1L,DRY-002,Dairy,Amul,15,litres,58,68,2027-01-02,AM-2612B,Amul Dairy Distributor,8901262010320
+Amul Masti Dahi Curd 400g,DRY-003,Dairy,Amul,18,packets,26,35,2027-01-03,AM-2612C,Amul Dairy Distributor,8901262150187
+Amul Malai Fresh Paneer 200g,DRY-004,Dairy,Amul,12,packets,72,92,2027-01-04,AM-2612D,Amul Dairy Distributor,8901262010603
+Amul Salted Butter 500g,DRY-005,Dairy,Amul,10,packets,245,285,2027-03-20,AM-2612E,Amul Dairy Distributor,8901262010016
+Amul Cheese Cubes 200g,DRY-006,Dairy,Amul,14,boxes,110,135,2027-02-28,AM-2612F,Amul Dairy Distributor,8901262010405
+Heritage Double Toned Milk 500ml,DRY-007,Dairy,Heritage,20,packets,22,28,2026-12-29,HD-2612A,Heritage Foods,8904089910014
+Mother Dairy Mishti Doi 400g,DRY-008,Dairy,Mother Dairy,9,boxes,54,70,2027-01-05,MD-2612A,Mother Dairy Supply,8901648910025
+Modern White Bread 400g,BKY-009,Bakery,Modern,16,packets,28,40,2027-01-01,MO-2612A,City Bakery Supply,8901058110112
+Britannia Brown Bread 400g,BKY-010,Bakery,Britannia,14,packets,34,48,2027-01-02,BR-2612A,City Bakery Supply,8901063142012
+Harvest Gold Pav Buns (6pc),BKY-011,Bakery,Harvest Gold,11,packets,22,32,2027-01-03,HG-2612A,City Bakery Supply,
+Fresh Cream Croissant 2pc,BKY-012,Bakery,Local Bake,8,boxes,50,80,2026-12-28,LB-2612A,Local Bakery House,
+Farm Fresh Eggs (Tray 12),EGG-013,Dairy,Venky,12,dozens,66,84,2027-01-10,VN-2612A,Venky Poultry Farm,
+Brown Eggs Organic (6pc),EGG-014,Dairy,Eggoz,10,boxes,58,78,2027-01-09,EG-2612A,Venky Poultry Farm,
+Fresh Tomatoes (Local),PRO-015,Fresh Produce,Farm Fresh,25,kg,22,36,2027-01-04,FM-2612A,Local Mandi Direct,
+Red Onions (Nasik),PRO-016,Fresh Produce,Farm Fresh,45,kg,24,38,2027-01-25,FM-2612B,Local Mandi Direct,
+Potatoes (Agra),PRO-017,Fresh Produce,Farm Fresh,50,kg,18,30,2027-01-30,FM-2612C,Local Mandi Direct,
+Fresh Palak Spinach 250g,PRO-018,Fresh Produce,Farm Fresh,14,packets,14,25,2027-01-01,FM-2612D,Local Mandi Direct,
+Coriander Leaves Bunch,PRO-019,Fresh Produce,Farm Fresh,18,pieces,8,15,2026-12-31,FM-2612E,Local Mandi Direct,
+Robusta Bananas,PRO-020,Fresh Produce,Farm Fresh,22,dozens,38,55,2027-01-03,FM-2612F,Local Mandi Direct,
+Shimla Apples,PRO-021,Fresh Produce,Farm Fresh,16,kg,135,180,2027-01-15,FM-2612G,Local Mandi Direct,
+Green Capsicum,PRO-022,Fresh Produce,Farm Fresh,10,kg,42,65,2027-01-06,FM-2612H,Local Mandi Direct,
+Sona Masoori Rice,GRN-023,Grains & Staples,Sri Laxmi,80,kg,48,62,2027-09-30,SL-2612A,Sri Laxmi Grains,
+India Gate Basmati Rice 5kg,GRN-024,Grains & Staples,India Gate,14,packets,490,585,2027-10-15,IG-2612A,Sri Laxmi Grains,8901512120019
+Aashirvaad Shudh Chakki Atta 5kg,GRN-025,Grains & Staples,Aashirvaad,18,packets,215,255,2027-05-20,ITC-2612A,ITC Wholesale,8901725121136
+Toor Dal (Arhar) Loose,GRN-026,Grains & Staples,Unbranded,35,kg,128,158,2027-08-10,SL-2612B,Sri Laxmi Grains,
+Moong Dal Yellow,GRN-027,Grains & Staples,Unbranded,25,kg,102,128,2027-08-15,SL-2612C,Sri Laxmi Grains,
+Chana Dal,GRN-028,Grains & Staples,Unbranded,22,kg,74,95,2027-08-20,SL-2612D,Sri Laxmi Grains,
+Tata Salt Iodized 1kg,GRN-029,Grains & Staples,Tata,40,packets,21,28,2028-06-30,TS-2612A,Tata Consumer Dist,8904043901015
+Refined Sugar Loose,GRN-030,Grains & Staples,Unbranded,55,kg,38,46,2028-01-15,SL-2612E,Sri Laxmi Grains,
+Fortune Sunlite Sunflower Oil 1L,OIL-031,Grains & Staples,Fortune,24,litres,128,155,2027-07-01,FT-2612A,Metro Cash & Carry,8906007280115
+Freedom Mustard Oil 1L,OIL-032,Grains & Staples,Freedom,15,litres,148,178,2027-07-15,FR-2612A,Metro Cash & Carry,
+Saffola Gold Cooking Oil 1L,OIL-033,Grains & Staples,Saffola,12,litres,168,205,2027-08-01,SF-2612A,Metro Cash & Carry,8901088072106
+Maggi 2-Minute Noodles 70g,SNK-034,Snacks & Confectionery,Maggi,60,packets,11,14,2027-06-15,MG-2612A,Nestle Wholesale,8901058852429
+Lays India Magic Masala 50g,SNK-035,Snacks & Confectionery,Lays,42,packets,16,20,2027-03-10,LY-2612A,PepsiCo Distributor,8901491101837
+Kurkure Masala Munch 85g,SNK-036,Snacks & Confectionery,Kurkure,35,packets,16,20,2027-03-20,KK-2612A,PepsiCo Distributor,8901491101219
+Parle-G Gold Biscuits 1kg,SNK-037,Snacks & Confectionery,Parle,20,packets,92,115,2027-05-01,PG-2612A,Parle Distributor,8901719105012
+Britannia Good Day Butter 200g,SNK-038,Snacks & Confectionery,Britannia,28,packets,30,40,2027-04-18,BR-2612B,Britannia Agency,8901063015012
+Haldiram's Aloo Bhujia 400g,SNK-039,Snacks & Confectionery,Haldiram,18,packets,82,105,2027-04-05,HL-2612A,Haldiram Depot,8904063210018
+Cadbury Dairy Milk Silk 60g,SNK-040,Snacks & Confectionery,Cadbury,22,pieces,68,85,2027-05-25,CD-2612A,Mondelez Supply,7622201431181
+Coca-Cola Original 330ml,BEV-041,Beverages,Coca-Cola,36,bottles,30,40,2027-05-30,CC-2612A,Coca-Cola Agency,5449000000996
+Thums Up 750ml,BEV-042,Beverages,Thums Up,30,bottles,34,45,2027-04-22,TU-2612A,Coca-Cola Agency,8901764012204
+Real Mixed Fruit Juice 1L,BEV-043,Beverages,Real,16,bottles,95,125,2027-01-06,RL-2612A,Dabur Wholesale,8901207040016
+Tropicana Orange Juice 1L,BEV-044,Beverages,Tropicana,14,bottles,102,135,2027-01-05,TR-2612A,PepsiCo Distributor,8902080102014
+Tata Tea Gold 500g,BEV-045,Beverages,Tata Tea,20,packets,248,305,2027-11-30,TT-2612A,Tata Consumer Dist,8901052010219
+Bru Instant Coffee 100g,BEV-046,Beverages,Bru,15,boxes,195,245,2027-12-10,BRU-2612A,HUL Wholesale,8901030702013
+Kissan Fresh Tomato Ketchup 500g,PKG-047,Packaged Goods,Kissan,18,bottles,82,108,2027-06-20,KS-2612A,HUL Wholesale,8901030801013
+Everest Turmeric Powder 200g,PKG-048,Packaged Goods,Everest,24,boxes,54,72,2027-09-10,EV-2612A,Everest Spices,8901786101016
+MDH Garam Masala 100g,PKG-049,Packaged Goods,MDH,20,boxes,70,92,2027-10-05,MDH-2612A,MDH Distributor,8902167001018
+ID Fresh Idli & Dosa Batter 1kg,DLI-050,Deli & Ready Meals,iD Fresh,14,packets,62,85,2027-01-02,ID-2612A,iD Fresh Foods,8906057190012

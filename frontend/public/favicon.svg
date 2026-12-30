@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#191919"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#D6B77B" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Minimal shopping bag handle -->
+  <path d="M23 22V18C23 13.03 27.03 9 32 9C36.97 9 41 13.03 41 18V22" stroke="#D6B77B" stroke-width="3" stroke-linecap="round"/>
+  <!-- Shopping bag silhouette -->
+  <rect x="14" y="21" width="36" height="33" rx="6" fill="#242424" stroke="#D6B77B" stroke-width="2.6"/>
+  <!-- Letter K monogram -->
+  <path d="M24 29V46M24 38L34.5 29M28.5 34.5L36 46" stroke="#D6B77B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle conservation leaf -->
+  <path d="M39 45C44.5 45 48 40.5 48 34.5C42.5 34.5 38.5 38 39 45Z" fill="#D6B77B"/>
+  <path d="M39.5 44.5C41.5 41.5 44 39 46.5 36.5" stroke="#191919" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

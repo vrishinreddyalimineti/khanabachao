@@ -1,0 +1,9 @@
+name,sku,category,quantity,unit,purchase_price,selling_price,expiry_date,supplier
+Amul Taaza Milk 500ml,MILK-500,Dairy,20,packets,24,30,2027-01-03,Amul Dairy Distributor
+Modern White Bread 400g,BREAD-400,Bakery,12,packets,28,38,2027-01-02,City Bakery Supply
+Farm Fresh Eggs (Tray),EGG-12,Dairy,8,dozens,66,84,2027-01-12,Venky Poultry
+Sona Masoori Rice 1kg,RICE-1KG,Grains & Staples,40,kg,48,62,2027-06-30,Sri Laxmi Grains
+Aashirvaad Atta 5kg,ATTA-5KG,Grains & Staples,10,packets,215,255,2027-05-15,ITC Wholesale
+Fortune Sunflower Oil 1L,OIL-1L,Grains & Staples,18,litres,128,155,2027-07-01,Metro Cash & Carry
+Fresh Tomatoes,TOM-KG,Fresh Produce,15,kg,22,35,2027-01-04,Local Mandi
+Fresh Curd 400g,CURD-400,Dairy,10,packets,26,35,2027-01-04,Amul Dairy Distributor
