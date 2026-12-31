@@ -82,7 +82,7 @@ function renderSampleLabelDataUrl(sample) {
   ctx.fillRect(20, 20, canvas.width - 40, 62);
   ctx.fillStyle = '#FFFFFF';
   ctx.font = 'bold 26px Arial, sans-serif';
-  ctx.fillText('SHELFLIFE FRESHMART LABEL', 42, 60);
+  ctx.fillText('KHANABACHAO STORE LABEL', 42, 60);
 
   // Product info
   ctx.fillStyle = '#0F172A';

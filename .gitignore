@@ -6,6 +6,9 @@ frontend/dist/
 *.log
 *.pyc
 .env
+.env.local
+.env.*.local
+.vercel/
 *.db
 *.db-wal
 *.db-shm
